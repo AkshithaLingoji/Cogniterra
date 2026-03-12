@@ -1,0 +1,20 @@
+[
+  {
+    "paper_id": "1202.2745",
+    "score": 0,
+    "status": "\u274c FAIL - No accuracy reported",
+    "ts": "12 Mar, 21:54"
+  },
+  {
+    "paper_id": "1512.03385",
+    "score": 0,
+    "status": "\u274c FAIL - No accuracy reported",
+    "ts": "12 Mar, 21:52"
+  },
+  {
+    "paper_id": "1409.1556",
+    "score": 97.4,
+    "status": "\u2705 PASS",
+    "ts": "12 Mar, 21:51"
+  }
+]
